@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_base_automation_form_batch_compact_v2" model="ir.ui.view">
+    <field name="name">base.automation.form.batch.compact.v2</field>
+    <field name="model">base.automation</field>
+    <field name="inherit_id" ref="base_automation.view_base_automation_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//field[@name='trigger']" position="after">
+        <field name="batch_on_time" attrs="{'invisible': [('trigger','!=','on_time')]}"/>
+      </xpath>
+    </field>
+  </record>
+</odoo>
