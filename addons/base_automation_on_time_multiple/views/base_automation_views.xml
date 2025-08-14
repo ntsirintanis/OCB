@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-  <record id="view_base_automation_form_batch_compact_v2" model="ir.ui.view">
-    <field name="name">base.automation.form.batch.compact.v2</field>
+  <record id="view_base_automation_form" model="ir.ui.view">
+    <field name="name">base.automation.form.ontime.multiple</field>
     <field name="model">base.automation</field>
     <field name="inherit_id" ref="base_automation.view_base_automation_form"/>
     <field name="arch" type="xml">
